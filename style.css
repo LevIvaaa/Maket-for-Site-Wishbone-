@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container-menu{
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.menu-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img{
+    display: block;
+    width: 220px;
+    height: 19px;
+    margin: 36px 0 0 32px;
+}
+
+.nav{
+    display: flex;
+    list-style: none;
+    margin-top: 45px;
+    margin-right: 50px;
+    align-items: center;
+}
+
+.nav li{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 24px;
+  color: #1B1A1A;
+  margin-right: 32px;
+  cursor: pointer;
+}
+
+.nav li:last-child{
+    background-color: black;
+    color: white;
+    border-radius: 16px;
+    font-size: 20px;
+    padding: 11px 20px;
+}
