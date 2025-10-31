@@ -13,27 +13,27 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 0 110px 0 110px;
 }
 
 .logo img{
     display: block;
     width: 220px;
     height: 19px;
-    margin: 36px 0 0 32px;
+    margin: 26px 0 26px 32px;
 }
 
 .nav{
     display: flex;
     list-style: none;
-    margin-top: 45px;
-    margin-right: 50px;
+    margin: 26px 50px 26px 0;
     align-items: center;
 }
 
 .nav li{
   font-family: 'Poppins', sans-serif;
   font-weight: 400;
-  font-size: 19px;
+  font-size: 17px;
   line-height: 24px;
   color: #1B1A1A;
   margin-right: 32px;
@@ -44,6 +44,66 @@
     background-color: black;
     color: white;
     border-radius: 16px;
-    font-size: 20px;
+    font-size: 19px;
     padding: 11px 20px;
+}
+
+.container-second{
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.second-inner{
+    display: flex;
+    background-color: rgb( 236, 231, 228);
+}
+
+.block-text{
+    width: 600px;
+    height: 566px;
+    margin: 77px 60px 77px 100px;
+}
+
+.one {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #645C55;
+    margin: 50px 0 20px 0;
+}
+.main-text {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 70px;
+    letter-spacing: 0%;
+    width: 330px;    
+    word-wrap: break-word;
+}
+.third {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    width: 535px;    
+    margin: 20px 0 0 0;
+}
+.four {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.4px;
+    margin: 35px 0 0 20px;
+}
+
+
+.photo img{
+    width: 720px;
+    height: 720px;
+    display: block;
 }
